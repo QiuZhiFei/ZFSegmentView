@@ -5,6 +5,7 @@ use_frameworks!
 target 'ZFSegmentView' do
 
 pod 'ZFSegmentView',
+  #    :git => 'https://zhifei_qiu@bitbucket.org/byguitarios/guitarstation.git', :commit => '175982260415d6612eaa27721ecef47166f6c8af'
       :path => 'ZFSegmentView.podspec'
 end
 
