@@ -3,7 +3,7 @@ This application makes use of the following third party libraries:
 
 ## ZFSegmentView
 
-Copyright (c) 2016, ZhiFei Qiu. <qiuzhifei521@gmail.com>
+Copyright (c) 2016, project contributors. <support@example.invalid>
 All rights reserved.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy

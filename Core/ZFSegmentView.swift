@@ -2,7 +2,7 @@
 //  ZFSlideSegmentView.swift
 //  SlideVC
 //
-//  Created by zhifei on 16/8/22.
+//  Created by project contributors on 16/8/22.
 //  Copyright © 2016年 Atelas. All rights reserved.
 //
 
